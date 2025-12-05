@@ -50,6 +50,7 @@ public class Bibliotheque
     public void Sauvegarder(string cheminFichier)
     {
         Console.WriteLine("Sauvegarde dans : " + Path.GetFullPath(cheminFichier));
+
         try
         {
             using FileStream fs = new FileStream(cheminFichier, FileMode.Create);
